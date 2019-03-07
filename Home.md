@@ -5,7 +5,14 @@ Requires Crafttweaker obviously.
 General Syntax:
 spawntabletweaker.addSpawn("modid:registryname", weight(int), min mobs (int), maximum mobs (int), CREATURE_TYPE, [biome names Array]);  
   
-Creature type is an enum and must be passed as string with one of the 4 values: "MONSTER", "CREATURE", "AMBIENT" or "WATER_CREATURE";  
+`registryName` is the entity registry name as string, for example: `"minecraft:zombie_pigman"` or `"techguns:supermutantbasic"`  
+
+`weight` is the spawn weight of the entity,   
+
+`min` and `max`: mobs can spawn in groups and this defines the min and max size of a group, 1 and 1 means exactly one mob will spawn.
+
+`type` is an enum constant the game uses and has to be passed as string, the following values are allowed: `"MONSTER"`, `"CREATURE"`, `"AMBIENT"` or `"WATER_CREATURE"`;
+
   
 Example .zs script:
 ```import mods.spawntabletweaker;
