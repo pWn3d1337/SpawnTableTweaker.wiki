@@ -1,4 +1,4 @@
-Allows to add Entity spawn entries and remove them from craftttweaker.
+Allows to add Entity spawn entries and remove them from crafttweaker.
 
 Requires Crafttweaker obviously.
 
@@ -23,4 +23,5 @@ spawntabletweaker.removeSpawn("minecraft:sheep", "CREATURE", ["minecraft:plains"
 spawntabletweaker.removeSpawn("minecraft:enderman", "MONSTER");
 
 //add modded npcs to spawn in all biomes with tag "END"
-spawntabletweaker.addSpawnTagsWhitelist("techguns:supermutantbasic", 5, 1, 1, "MONSTER", ["END"]);```
+spawntabletweaker.addSpawnTagsWhitelist("techguns:supermutantbasic", 5, 1, 1, "MONSTER", ["END"]);
+```
