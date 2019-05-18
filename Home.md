@@ -15,7 +15,8 @@ spawntabletweaker.addSpawn("modid:registryname", weight(int), min mobs (int), ma
 
   
 Example .zs script:
-```import mods.spawntabletweaker;
+```
+import mods.spawntabletweaker;
 
 //spawns zombie pigmans in plains biomes
 spawntabletweaker.addSpawn("minecraft:zombie_pigman", 20, 1, 1, "MONSTER", ["minecraft:plains"]);
